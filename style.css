@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body {
+    background-color: #ffffff;
+    color: #151b29;
+    text-align: center;
+}
+.mtavarikonteineri {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+.logotipiszona {
+    margin-bottom: 40px;
+}
+.logotipi {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+.logotipi span {
+    color: #4f7df3;
+}
+.teqstiszona h2 {
+    font-size: 36px;
+    color: #969696;
+    font-weight: 300;
+    margin-bottom: 15px;
+}
+.teqstiszona h2 span {
+    color: #151b29;
+    font-weight: 700;
+}
+.teqstiszona p {
+    font-size: 15px;
+    color: #151b29;
+    margin-bottom: 35px;
+}
+.formiszona {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 60px;
+}
+.meilisinfuti {
+    flex: 2;
+    padding: 16px 25px;
+    border: 1px solid #cbcbfe;
+    border-radius: 30px;
+    font-size: 14px;
+    outline: none;
+    color: #151b29;
+}
+.meilisinfuti::placeholder {
+    color: #cbcbfe;
+}
+.notifaileknopka {
+    flex: 1;
+    background-color: #4f7df3;
+    color: #ffffff;
+    border: none;
+    padding: 16px 0;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(79, 125, 243, 0.3);
+    transition: 0.2s;
+}
+.notifaileknopka:hover {
+    background-color: #3b66d6;
+}
+.vizualuriicor {
+    width: 100%;
+}
+.mtavarifoto {
+    width: 100%;
+    display: block;
+}
